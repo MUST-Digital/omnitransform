@@ -19,6 +19,6 @@ setup(
     py_modules=["omnitransform"],
     package_dir={"": "omnitransform"},
     long_description=read("README.md"),
-    install_requires=["openpyxl==3.0.5"],
+    install_requires=["openpyxl<3.2.0"],
     python_requires=">=3.7",
 )
